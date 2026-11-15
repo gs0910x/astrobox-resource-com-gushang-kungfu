@@ -1,0 +1,89 @@
+{
+  "item": {
+    "id": "com.gushang.kungfu",
+    "restype": "quick_app",
+    "name": "我功夫特牛",
+    "description": "把江湖装进手腕，打出属于你的武林绝学！\n《我功夫特牛》是一款为小米手环制作的离线武侠动作闯关游戏。左右走位、近身自动出招，看准敌人抬手的瞬间闪身反击，从竹林一路战至武林绝巅。\n- 12大章节、与不同招式的武林首领交手。\n- 16件特色兵器，支持强化传承与免费试兵。\n- 36种武学秘籍、8套组合绝技，每次闯关搭出不同流派。\n- 震山掌、金钟罩、回春诀、双向剑气、狮吼功，可装配两种主动武学，搭配独立闪身灵活应战。\n- 药庐、侠客、隐士与险桥等江湖奇遇，以及高手挑战、短章试炼和无尽擂台。\n- 清波自动保存，支持续关、右滑暂停和逐级返回；激活后可离线游玩。",
+    "preview": [
+      "media/preview-01-home.png",
+      "media/preview-02-combat.png",
+      "media/preview-03-skills.png",
+      "media/preview-04-weapon.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "18848",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "官网（购买）",
+      "url": "https://zy.gs0910.top/",
+      "icon": "globe"
+    },
+    {
+      "title": "加入QQ群",
+      "url": "https://qun.qq.com/universal-share/share?ac=1&authKey=wPFcFW4GSV56gEi5a86nBQF3PgYls8pGT%2Brej4EEvVnx9zHM2FVOO54PUHYivigQ&busi_data=eyJncm91cENvZGUiOiI5Nzk4MDU5MjUiLCJ0b2tlbiI6Ilg2M2tmYS9VK1dZYXBneHZNSFdMVFBXb1hsL3psSUpiaUlGQlg3ZVUzUHJ5RXd5QnVmbmVHYVJ2WnFVRGV3eXYiLCJ1aW4iOiIyMTk1MjIyOTc1In0%3D&data=hR07zbfYdpZA-WKoDpE6qXwqbxMVNF0QpBetkf1mtA07OKjTGItPw6N9TyQ2DagszXJHBaPy2oYG48WRRAALKA&svctype=4&tempid=h5_group_info",
+      "icon": "link"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-square-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmrw5xring": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-square-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmrw6": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-square-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb10": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-capsule-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb10nfc": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-capsule-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb10p": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-square-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb11": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-capsule-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb11nfc": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-capsule-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb9": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-capsule-1.4.1.rpk",
+      "versionCode": 7
+    },
+    "xmb9p": {
+      "version": "1.4.1",
+      "file_name": "downloads/kungfu-square-1.4.1.rpk",
+      "versionCode": 7
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
