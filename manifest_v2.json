@@ -8,10 +8,13 @@
       "media/preview-01-home.png",
       "media/preview-02-combat.png",
       "media/preview-03-skills.png",
-      "media/preview-04-weapon.png"
+      "media/preview-04-weapon.png",
+      "media/preview-07-modes.png",
+      "media/preview-04-weapon-detail.png",
+      "media/preview-12-IP-notice.png"
     ],
     "icon": "media/icon.png",
-    "cover": "media/cover.jpg",
+    "cover": "media/download.jpg",
     "author": [
       {
         "name": "18848",
