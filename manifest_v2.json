@@ -3,14 +3,14 @@
     "id": "com.gushang.soulknight.foresttrial",
     "restype": "quick_app",
     "name": "元气骑士",
-    "description": "元气骑士手环移植版，素材与玩法还原度较高，实测30fps+，逐房清怪、挑选奖励，最后挑战boss，来这里开启你的冒险吧购买gs0910.cn",
+    "description": "《元气骑士》是为手环改编的像素地牢动作游戏。左手拇指拖动摇杆走位，骑士会自动瞄准视线内的敌人；遇到包围，就点右侧技能键开启双持，边躲弹幕边反击，逐房清怪、挑选奖励，最后挑战boss，来这里开启你的冒险吧购买",
     "preview": [
-      "media/01-地牢入口.png",
-      "media/02-摇杆战斗.png",
+      "media/01-森林入口.png",
+      "media/02-胶囊战斗.png",
       "media/03-双持技能.png",
-      "media/04-关卡奖励.png",
-      "media/05-古树王庭.png",
-      "media/06-胶囊与方形.png",
+      "media/04-操作指南.png",
+      "media/05-独立暂停.png",
+      "media/06-屏幕适配.png",
       "media/版权说明.png"
     ],
     "icon": "media/图标.png",
@@ -31,54 +31,54 @@
   ],
   "downloads": {
     "xmrw5": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmrw5xring": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmrw6": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb10": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb10nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb10p": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb11nfc": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb11": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb9": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-胶囊版-1.0.1.rpk",
+      "versionCode": 2
     },
     "xmb9p": {
-      "version": "1.0.0",
-      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.0.rpk",
-      "versionCode": 1
+      "version": "1.0.1",
+      "file_name": "downloads/元气骑士-森林试炼-方形版-1.0.1.rpk",
+      "versionCode": 2
     }
   },
   "ext": {}
